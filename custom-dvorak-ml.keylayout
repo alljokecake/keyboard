@@ -2,7 +2,7 @@
 <!DOCTYPE keyboard SYSTEM "file://localhost/System/Library/DTDs/KeyboardLayout.dtd">
 <!--Created by Ukelele version 375 on 2026-01-01 at 4:12 (GMT-8)-->
 <!--Last edited by Ukelele version 375 on 2026-01-15 at 9:20 (GMT-8)-->
-<keyboard group="126" id="-28135" name="dvorak-lm" maxout="1">
+<keyboard group="126" id="-28135" name="dvorak-ml" maxout="1">
     <layouts>
         <layout first="0" last="17" mapSet="ANSI" modifiers="Modifiers"/>
         <layout first="18" last="18" mapSet="JIS" modifiers="Modifiers"/>
